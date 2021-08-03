@@ -2,7 +2,7 @@ Welcome to the FREE-FIRE-TOURNAMENT Registration
 
 Register Here 
 
-Instagram ID : *.apk
+Instagram ID : 
 
 Password : 
 
